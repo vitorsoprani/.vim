@@ -4,7 +4,7 @@ if executable('clangd')
 		autocmd!
 		autocmd User lsp_setup call lsp#register_server({
 				\ 'name': 'clangd',
-				\ 'cmd': {server_info->['clangd']},
+				\ 'cmd': {server_info->['clangd', '--enable-config']},
 				\ 'whitelist': ['c', 'cpp', 'objc', 'objcpp'],
 				\ })
 		autocmd FileType c setlocal omnifunc=lsp#complete
