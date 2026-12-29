@@ -7,6 +7,7 @@ set number
 set relativenumber
 set colorcolumn=80
 set cursorline
+set laststatus=2
 
 set mouse=a
 set scrolloff=16
